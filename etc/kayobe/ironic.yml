@@ -49,7 +49,10 @@
 #kolla_ironic_default_management_interface:
 
 # Specify the list of network interfaces to load during service initialization.
-#kolla_ironic_enabled_network_interfaces:
+kolla_ironic_enabled_network_interfaces:
+  - flat
+  - neutron
+  - noop
 
 # Default network interface to be used for nodes that do not have
 # network_interface field set.

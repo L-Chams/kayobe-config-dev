@@ -20,6 +20,10 @@ aio_interface: breth1
 # Use dummy1 if it exists, otherwise the bridge will have no ports.
 aio_bridge_ports: "{{ ['dummy1'] if 'ansible_dummy1' in hostvars[inventory_hostname] else [] }}"
 
+# Controller interface on provision-wl network
+provision_wl_interface: breth2.1234
+# Use dummy2 if it exists, otherwise the bridge will have no ports.
+provision_wl_bridge_ports: "{{ ['dummy2'] if 'ansible_dummy2' in hostvars[inventory_hostname] else [] }}"
 ###############################################################################
 # Dummy variable to allow Ansible to accept this file.
 workaround_ansible_issue_8743: yes
