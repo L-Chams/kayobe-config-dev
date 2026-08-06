@@ -331,7 +331,7 @@
 #kolla_enable_hacluster:
 #kolla_enable_haproxy:
 #kolla_enable_haproxy_memcached:
-#kolla_enable_heat:
+kolla_enable_heat: false
 #kolla_enable_heat_horizon_policy_file:
 #kolla_enable_horizon:
 #kolla_enable_horizon_blazar:
@@ -349,9 +349,9 @@
 #kolla_enable_horizon_tacker:
 #kolla_enable_horizon_trove:
 #kolla_enable_horizon_watcher:
-#kolla_enable_ironic:
-#kolla_enable_ironic_dnsmasq:
-#kolla_enable_ironic_neutron_agent:
+kolla_enable_ironic: True
+kolla_enable_ironic_dnsmasq: false
+kolla_enable_ironic_neutron_agent: false
 #kolla_enable_ironic_prometheus_exporter:
 #kolla_enable_ironic_pxe_filter:
 #kolla_enable_iscsid:
