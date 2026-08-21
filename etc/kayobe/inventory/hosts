@@ -25,6 +25,7 @@ controllers
 
 [ctl-switches]
 # Add control and provisioning switches here if required.
+switch1
 
 [hs-switches]
 # Add high speed switches here if required.

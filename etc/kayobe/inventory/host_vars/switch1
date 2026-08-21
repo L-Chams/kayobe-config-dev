@@ -1,0 +1,12 @@
+---
+switch_facts_mac: " 0c:4a:07:2d:00:00"
+ansible_host: 192.168.33.10
+ansible_user: admin
+ansible_ssh_pass: admin
+switch_type: dellos10
+
+switch_interface_config:
+  ethernet 1/1/1:
+    description: "Trial description"
+    config:
+      - "no shutdown" # doesn't change anything
