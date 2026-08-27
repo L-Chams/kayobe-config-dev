@@ -349,9 +349,9 @@
 #kolla_enable_horizon_tacker:
 #kolla_enable_horizon_trove:
 #kolla_enable_horizon_watcher:
-#kolla_enable_ironic:
-#kolla_enable_ironic_dnsmasq:
-#kolla_enable_ironic_neutron_agent:
+kolla_enable_ironic: True
+kolla_enable_ironic_dnsmasq: false
+kolla_enable_ironic_neutron_agent: false
 #kolla_enable_ironic_prometheus_exporter:
 #kolla_enable_ironic_pxe_filter:
 #kolla_enable_iscsid:

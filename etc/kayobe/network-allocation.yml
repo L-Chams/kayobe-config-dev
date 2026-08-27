@@ -4,3 +4,5 @@ aio_ips:
   infra-vm-1: 192.168.33.6
   seed: 192.168.33.5
   seed-hypervisor: 192.168.33.4
+provision_wl_ips:
+  controller0: 192.168.34.3

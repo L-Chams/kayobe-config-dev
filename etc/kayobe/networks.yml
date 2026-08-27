@@ -28,7 +28,7 @@ oob_wl_net_name: aio
 # Name of the network used by the overcloud hosts to provision the bare metal
 # workload hosts.
 #provision_wl_net_name:
-provision_wl_net_name: aio
+provision_wl_net_name: provision_wl
 
 # Name of the network used to expose the internal OpenStack API endpoints.
 #internal_net_name:
@@ -42,6 +42,7 @@ internal_net_name: aio
 #external_net_names:
 external_net_names:
   - aio
+  - provision_wl
 
 # Name of the network used to expose the public OpenStack API endpoints.
 #public_net_name:
@@ -70,7 +71,7 @@ swift_storage_replication_net_name: aio
 # Name of the network used to perform hardware introspection on the bare metal
 # workload hosts.
 #inspection_net_name:
-inspection_net_name: aio
+inspection_net_name: provision_wl
 
 # Name of the network used to perform cleaning on the bare metal workload
 # hosts
@@ -103,8 +104,21 @@ aio_allocation_pool_start: 192.168.33.3
 aio_allocation_pool_end: 192.168.33.30
 aio_neutron_allocation_pool_start: 192.168.33.31
 aio_neutron_allocation_pool_end: 192.168.33.127
+aio_neutron_gateway: 192.168.33.1
 aio_inspection_allocation_pool_start: 192.168.33.128
 aio_inspection_allocation_pool_end: 192.168.33.254
+
+# Provisioning network for baremetal workload nodes
+provision_wl_cidr: 192.168.34.0/24
+provision_wl_allocation_pool_start: 192.168.34.3
+provision_wl_allocation_pool_end: 192.168.34.40
+provision_wl_neutron_allocation_pool_start: 192.168.34.31
+provision_wl_neutron_allocation_pool_end: 192.168.34.127
+provision_wl_neutron_gateway: 192.168.34.1
+provision_wl_inspection_allocation_pool_start: 192.168.34.128
+provision_wl_inspection_allocation_pool_end: 192.168.34.254
+provision_wl_inspection_gateway: 192.168.34.1
+provision_wl_vlan: 1234
 
 ###############################################################################
 # Network virtual patch link configuration.
